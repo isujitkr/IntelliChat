@@ -241,7 +241,7 @@ const Artifact = () => {
         initial={{ width: "400px" }}
         animate={{ width: collapsed ? "48px" : "400px" }}
         transition={{ duration: 0.3, ease: "easeInOut" }}
-        className="hidden lg:flex h-full border-1 border-white/[0.06] flex-col overflow-hidden shrink-0 w-[250px]"
+        className="hidden lg:flex h-full border-l border-white/[0.06] flex-col overflow-hidden shrink-0 w-[250px]"
       >
         <PanelContent/>
       </motion.div>

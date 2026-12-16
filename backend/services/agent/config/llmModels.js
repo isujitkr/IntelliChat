@@ -25,6 +25,8 @@ export const getModel = (agent) => {
             return grok;
         case "coding":
             return openRouter;
+        case "imageAnalyzer":
+            return gemini;
       
         default:
             return grok;
